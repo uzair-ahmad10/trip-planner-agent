@@ -27,8 +27,12 @@ The core logic utilizes a sequential **CrewAI** workflow consisting of three exp
 1. **Personalized Activity Planner**: Analyzes traveler preferences, origins, and dates to suggest 3 surprise destinations, pick the best one, and list 5 custom activities.
 2. **Restaurant & Scenic Location Scout**: Explores and selects 3 top-rated/hidden-gem restaurants and 2 scenic spots tailored to the traveler's interests.
 3. **Itinerary Compiler**: Takes all suggestions and compiles a detailed day-by-day travel itinerary document minimizing travel friction.
-4. 
+4. ![Agent Architecture](Architecture.png)
 ---
+
+## Project Screen Shot
+![Project Screenshot](Screenshot.png)
+
 
 ## 🛠️ Setup & Installation
 
